@@ -1,0 +1,97 @@
+    1  ls
+    2  ls /
+    3  useradd max
+    4  useradd leclerc
+    5  useradd russell
+    6  useradd gasly
+    7  useradd antonelli
+    8  groupadd -g 3001 coordinacion
+    9  groupadd -g 3002 lineaprogramacion
+   10  groupadd -g 3003 lineati
+   11  usermod -aG coordinacion max leclerc
+   12  usermod -aG coordinacion max
+   13  usermod -aG coordinacion leclerc
+   14  usermod -aG lineaprogramacion russell
+   15  usermod -aG lineaprogramacion gasly
+   16  usermod -aG lineati antonelli
+   17  cat /etc/passwd | tail -n 10
+   18  usermod -g coordinacion max
+   19  usermod -g coordinacion leclerc
+   20  usermod -g lineaprogramacion russell
+   21  usermod -g lineaprogramacion gasly
+   22  usermod -g lineati antonelli
+   23  cat /etc/passwd | tail -n 10
+   24  mkdir -p /rcastellanos168
+   25  bash -c 'for u in max leclerc russell gasly antonelli; do
+   26  mkdir -p /rcastellanos168/$u/{unab,materias,personal}
+   27  touch /rcastellanos168/$u/unab/semillero.txt
+   28  touch /rcastellanos168/$u/materias/comandos.txt /rcastellanos168/$u/materias/materias.txt
+   29  touch /rcastellanos168/$u/personal/datos.txt
+   30  done'
+   31  tree /rcastellanos168
+   32  dnf install nano -y
+   33  nano /rcastellanos168/max/materias/comandos.txt
+   34  cat /rcastellanos168/max/materias/comandos.txt
+   35  nano /rcastellanos168/max/materias/materias.txt
+   36  nano /rcastellanos168/max/personal/datos.txt
+   37  nano /rcastellanos168/leclerc/materias/comandos.txt
+   38  nano /rcastellanos168/leclerc/materias/materias.txt
+   39  nano /rcastellanos168/leclerc/personal/datos.txt
+   40  nano /rcastellanos168/russell/materias/comandos.txt
+   41  nano /rcastellanos168/russell/materias/materias.txt
+   42  nano /rcastellanos168/russell/personal/datos.txt
+   43  nano /rcastellanos168/gasly/materias/comandos.txt
+   44  nano /rcastellanos168/gasly/materias/materias.txt
+   45  nano /rcastellanos168/gasly/personal/datos.txt
+   46  nano /rcastellanos168/antonelli/materias/comandos.txt
+   47  nano /rcastellanos168/antonelli/materias/materias.txt
+   48  nano /rcastellanos168/antonelli/personal/datos.txt
+   49  tree /rcastellanos168
+   50  chmod 700 /rcastellanos168/*/unab /rcastellanos168/
+   51  chmod 700 /rcastellanos168/* /rcastellanos168/*/unab /rcastellanos168/*/materias /rcastellanos168/*/personal
+   52  chmod 600 /rcastellanos168/*/unab/semillero.txt
+   53  chmod 600 /rcastellanos168/*/materias/comandos.txt
+   54  chmod 600 /rcastellanos168/*/materias/materias.txt
+   55  chmod 600 /rcastellanos168/*/personal/datos.txt
+   56  ls -lR /rcastellanos168 | less
+   57  tar -cvzf /root/max.tar.gz -C /rcastellanos168 max
+   58  tar -cvzf /root/leclerc.tar.gz -C /rcastellanos168 leclerc
+   59  tar -cvzf /root/russell.tar.gz -C /rcastellanos168 russell
+   60  tar -cvzf /root/gasly.tar.gz -C /rcastellanos168 gasly
+   61  tar -cvzf /root/antonelli.tar.gz -C /rcastellanos168 antonelli
+   62  ls -lR /rcastellanos168 | less
+   63  ls -lh /root
+   64  poweroff
+   65  history
+   66  clear
+   67  poweroff
+   68  ls /
+   69  ls
+   70  pwd
+   71  cd /rcastellanos168
+   72  cd
+   73  mkdir proyecto
+   74  ls
+   75  rmdir proyecto
+   76  ls
+   77  echo "Hola"
+   78  touch as.txt
+   79  ls
+   80  nano as.txt
+   81  ifconfig
+   82  history
+   83  cat as.txt
+   84  nano as.txt
+   85  head as.txt
+   86  more as.txt
+   87  date
+   88  cal 2025
+   89  who
+   90  fdisk -l
+   91  ps -A
+   92  free
+   93  cp as.txt /rcastellanos168
+   94  ls /rcastellanos168
+   95  mv as.txt texto.txt
+   96  ls
+   97  history > /rcastellanos168/comandos.txt
